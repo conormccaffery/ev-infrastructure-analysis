@@ -120,7 +120,7 @@ opportunity_score_palette <- colorNumeric(
 
 ev_strategy_map <- leaflet(data = cinema_map_data) %>% 
   # Map Layer 1
-  addProviderTiles(providers$CartoDB.Positron) %>% 
+  addProviderTiles(providers$Esri.WorldGrayCanvas) %>% 
   # Map Layer 2
   addCircleMarkers(
     lng = ~long,
